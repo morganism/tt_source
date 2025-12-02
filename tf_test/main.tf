@@ -1,6 +1,4 @@
-comment
 
-#
 
 #main
 terraform {
@@ -106,6 +104,7 @@ resource "aws_nat_gateway" "main_1" {
 resource "aws_route_table" "public" {
   vpc_id = aws_vpc.main.id
 
+  
   route {
     cidr_block = "0.0.0.0/0"
     gateway_id = aws_internet_gateway.main.id
